@@ -1,4 +1,4 @@
-namespace WinFormsApp1
+namespace UART_Project
 {
     internal static class Program
     {
